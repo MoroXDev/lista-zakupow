@@ -1,0 +1,15 @@
+C:\Users\szcze\Desktop\lista-zakupow\bin\Debug\net8.0\lista-zakupów.exe
+C:\Users\szcze\Desktop\lista-zakupow\bin\Debug\net8.0\lista-zakupów.deps.json
+C:\Users\szcze\Desktop\lista-zakupow\bin\Debug\net8.0\lista-zakupów.runtimeconfig.json
+C:\Users\szcze\Desktop\lista-zakupow\bin\Debug\net8.0\lista-zakupów.dll
+C:\Users\szcze\Desktop\lista-zakupow\bin\Debug\net8.0\lista-zakupów.pdb
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.AssemblyInfoInputs.cache
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.AssemblyInfo.cs
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.csproj.CoreCompileInputs.cache
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.sourcelink.json
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.dll
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\refint\lista-zakupów.dll
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.pdb
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\lista-zakupów.genruntimeconfig.cache
+C:\Users\szcze\Desktop\lista-zakupow\obj\Debug\net8.0\ref\lista-zakupów.dll
